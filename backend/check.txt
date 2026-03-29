@@ -1,0 +1,9 @@
+SystemCheckError: System check identified some issues:
+
+ERRORS:
+applications.Application.job: (fields.E300) Field defines a relation with model 'companies.JobPosting', which is either not installed, or is abstract.
+applications.Application.job: (fields.E307) The field applications.Application.job was declared with a lazy reference to 'companies.jobposting', but app 'companies' doesn't provide model 'jobposting'.
+applications.Application.resume_version: (fields.E303) Reverse query name for 'applications.Application.resume_version' clashes with field name 'resumes.ResumeVersion.application'.
+	HINT: Rename field 'resumes.ResumeVersion.application', or add/change a related_name argument to the definition for field 'applications.Application.resume_version'.
+
+System check identified 3 issues (0 silenced).

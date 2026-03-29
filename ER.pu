@@ -1,0 +1,141 @@
+@startuml ReferrAI-Engine_ER
+!include puml-theme-ide.puml
+
+entity User {
+    +UUID id
+    email
+    full_name
+    password
+    is_active
+    created_at
+    updated_at
+}
+
+entity Company {
+    +UUID id
+    name
+    industry
+    website
+    location
+    tech_stack
+    notes
+    created_at
+}
+
+entity JobPosting {
+    +UUID id
+    company_id
+    role_title
+    job_link
+    location
+    job_type
+    salary_range
+    description
+    source
+    raw_import_id
+    created_at
+}
+
+entity Application {
+    +UUID id
+    user_id
+    job_id
+    status
+    applied_via
+    date_applied
+    follow_up_date
+    response_date
+    resume_version_id
+    notes
+    created_at
+    updated_at
+}
+
+entity ResumeProfile {
+    +UUID id
+    user_id
+    original_file_path
+    parsed_data
+    created_at
+}
+
+entity ResumeVersion {
+    +UUID id
+    application_id
+    version_name
+    tailored_for_role
+    generated_file_path
+    ai_summary
+    created_at
+}
+
+entity MessageTemplate {
+    +UUID id
+    template_type
+    subject_template
+    body_template
+    created_at
+}
+
+entity GeneratedMessage {
+    +UUID id
+    application_id
+    contact_name
+    contact_email
+    subject
+    generated_body
+    edited_body
+    message_type
+    status
+    created_at
+}
+
+entity IntegrationLog {
+    +UUID id
+    source
+    raw_payload
+    processed
+    extracted_company
+    extracted_role
+    linked_job_id
+    created_at
+}
+
+entity Notification {
+    +UUID id
+    user_id
+    type
+    title
+    message
+    related_object_id
+    is_read
+    created_at
+}
+
+entity Contact {
+    +UUID id
+    company_id
+    name
+    email
+    linkedin_url
+    designation
+    relationship_type
+    last_contacted
+    created_at
+}
+
+User ||--o{ Application
+User ||--o{ ResumeProfile
+User ||--o{ Notification
+
+Company ||--o{ JobPosting
+Company ||--o{ Contact
+
+JobPosting ||--o{ Application
+
+Application ||--o{ ResumeVersion
+Application ||--o{ GeneratedMessage
+
+IntegrationLog ||--o{ JobPosting
+
+@enduml

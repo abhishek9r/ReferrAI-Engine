@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ReferrAI Importer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container border-glow">
+    <header>
+      <h1 class="logo">REFERR<span class="highlight">AI</span></h1>
+      <p class="tagline">JOB IMPORTER</p>
+    </header>
+
+    <!-- Phase 1: Import Button -->
+    <main id="phase-import">
+      <div class="main-actions">
+        <button id="importBtn" class="primary-btn">
+          <span class="btn-icon">⬇</span> IMPORT JOB
+        </button>
+        <button id="manualBtn" class="secondary-btn">
+          <span class="btn-icon">✎</span> MANUAL ENTRY
+        </button>
+      </div>
+      <div id="status-container">
+        <span class="prompt">&gt; </span><span id="status">IDLE — OPEN A JOB POSTING & CLICK IMPORT</span>
+      </div>
+      <button id="settingsBtn" class="settings-btn" title="Settings">⚙</button>
+    </main>
+
+    <!-- Phase 2: Preview / Edit -->
+    <main id="phase-preview" class="hidden">
+      <div class="job-preview">
+        <div class="preview-header">
+          <span class="preview-badge" id="preview-badge">EXTRACTED</span>
+          <button id="reExtractBtn" class="icon-btn" title="Re-extract">↻</button>
+        </div>
+
+        <div class="detail-row">
+          <span class="detail-label">ROLE</span>
+          <input type="text" id="pv-role" class="preview-input" placeholder="Title">
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">COMPANY</span>
+          <input type="text" id="pv-company" class="preview-input" placeholder="Organization">
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">LOCATION</span>
+          <input type="text" id="pv-location" class="preview-input" placeholder="City / Remote">
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">JOB ID</span>
+          <input type="text" id="pv-job-id" class="preview-input" placeholder="External ID">
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">EXPERIENCE</span>
+          <input type="text" id="pv-experience" class="preview-input" placeholder="e.g. 2+ Yrs">
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">DATE APP</span>
+          <input type="date" id="pv-date" class="preview-input">
+        </div>
+
+        <div class="skills-section">
+          <span class="detail-label">SKILLS (COMMA SEP)</span>
+          <textarea id="pv-skills-input" class="preview-input skills-area" placeholder="Python, React, AWS..."></textarea>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button id="btnApply" class="action-btn btn-apply">
+          ⚡ APPLY NOW
+        </button>
+        <button id="btnSave" class="action-btn btn-save">
+          📌 SAVE FOR LATER
+        </button>
+      </div>
+      <button id="cancelPreviewBtn" class="text-link">← BACK</button>
+    </main>
+
+    <!-- Settings Phase -->
+    <main id="phase-settings" class="hidden">
+      <div class="settings-card">
+        <h2 class="section-title">CONFIGURATION</h2>
+        <div class="space-y-4">
+          <div class="input-group">
+            <label>API BASE URL</label>
+            <input type="text" id="set-base-url" placeholder="http://localhost:8000">
+          </div>
+          <div class="input-group">
+            <label>AUTH TOKEN (BEARER)</label>
+            <input type="password" id="set-token" placeholder="Paste your token here">
+          </div>
+          <button id="saveSettingsBtn" class="primary-btn">SAVE SETTINGS</button>
+          <button id="closeSettingsBtn" class="text-link">CANCEL</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Phase 3: Sending -->
+    <main id="phase-sending" class="hidden">
+      <div class="loader-container">
+        <div class="spinner"></div>
+        <p class="loader-text">SENDING TO DATABASE...</p>
+      </div>
+    </main>
+
+    <!-- Phase 4: Result -->
+    <main id="phase-result" class="hidden">
+      <div id="result-card" class="result-card">
+        <span id="result-icon" class="result-icon">✓</span>
+        <p id="result-text" class="result-text">DONE</p>
+      </div>
+      <button id="resetBtn" class="primary-btn btn-reset">
+        ↻ IMPORT ANOTHER
+      </button>
+    </main>
+
+    <footer>
+      <p class="version">v2.0.0</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

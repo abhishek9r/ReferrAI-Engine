@@ -1,0 +1,16 @@
+{
+    "typeCheckingMode": "basic",
+    "reportMissingImports": true,
+    "venvPath": "../",
+    "venv": "venv",
+    "pythonVersion": "3.13",
+    "pythonPlatform": "Windows",
+    "plugins": [
+        {
+            "module": "mypy_django_plugin.main"
+        }
+    ],
+    "extraPaths": [
+        "../venv/Lib/site-packages"
+    ]
+}

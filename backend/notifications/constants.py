@@ -1,0 +1,5 @@
+JOB_IMPORTED = "job_imported"
+FOLLOWUP_DUE = "followup_due"
+RESUME_GENERATED = "resume_generated"
+MESSAGE_GENERATED = "message_generated"
+APPLICATION_UPDATED = "application_updated"

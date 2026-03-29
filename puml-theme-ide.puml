@@ -1,0 +1,69 @@
+!$THEME = "tokyonight"
+
+!$BGCOLOR = "#1a1b26"
+!$TEXTCOLOR = "#a9b1d6"
+!$BORDERCOLOR = "#414868"
+!$PRIMARY = "#7aa2f7"
+!$SECONDARY = "#bb9af7"
+!$TEXT_MUTED = "#565f89"
+!$COMMENT = "#9ece6a"
+!$BOXBG = "#24283b"
+!$HEADERBG = "#1f2335"
+!$WARNING = "#ff9e64"
+!$DANGER = "#f7768e"
+
+skinparam BackgroundColor $BGCOLOR
+skinparam DefaultFontColor $TEXTCOLOR
+skinparam DefaultFontName "Consolas"
+skinparam Shadowing false
+skinparam RoundCorner 6
+
+skinparam ClassBackgroundColor $BOXBG
+skinparam ClassHeaderBackgroundColor $HEADERBG
+skinparam ClassBorderColor $BORDERCOLOR
+skinparam ClassFontColor $SECONDARY
+skinparam ClassAttributeFontColor $TEXTCOLOR
+skinparam ClassAttributeIconSize 0
+
+skinparam EntityBackgroundColor $BOXBG
+skinparam EntityBorderColor $PRIMARY
+skinparam EntityFontColor $SECONDARY
+
+skinparam ArrowColor $PRIMARY
+skinparam ArrowFontColor $TEXTCOLOR
+
+skinparam DatabaseBackgroundColor $BOXBG
+skinparam DatabaseBorderColor $SECONDARY
+skinparam DatabaseFontColor $PRIMARY
+
+skinparam NoteBackgroundColor $HEADERBG
+skinparam NoteBorderColor $COMMENT
+skinparam NoteFontColor $TEXTCOLOR
+
+skinparam PackageBackgroundColor $BGCOLOR
+skinparam PackageBorderColor $BORDERCOLOR
+skinparam PackageFontColor $TEXTCOLOR
+
+skinparam ObjectBackgroundColor $BOXBG
+skinparam ObjectBorderColor $PRIMARY
+skinparam ObjectFontColor $SECONDARY
+
+skinparam UsecaseBackgroundColor $BOXBG
+skinparam UsecaseBorderColor $PRIMARY
+skinparam UsecaseFontColor $SECONDARY
+
+skinparam ComponentBackgroundColor $BOXBG
+skinparam ComponentBorderColor $PRIMARY
+skinparam ComponentFontColor $SECONDARY
+
+skinparam InterfaceBackgroundColor $BOXBG
+skinparam InterfaceBorderColor $BORDERCOLOR
+skinparam InterfaceFontColor $SECONDARY
+
+skinparam SequenceLifeLineBackgroundColor $BOXBG
+skinparam SequenceLifeLineBorderColor $BORDERCOLOR
+skinparam SequenceParticipantBackgroundColor $BOXBG
+skinparam SequenceParticipantBorderColor $PRIMARY
+skinparam SequenceParticipantFontColor $SECONDARY
+skinparam SequenceGroupBackgroundColor $BOXBG
+skinparam SequenceGroupBorderColor $BORDERCOLOR
